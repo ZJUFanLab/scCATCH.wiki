@@ -1,9 +1,9 @@
 ### For __Human__ tissue, tissue types are listed as follows:</font>
 <img src='https://img.shields.io/badge/human-tissue-red.svg'>
 
-- __Adipose tissue-related__: 'Abdominal adipose tissue'; 'Adipose tissue'; 'Brown adipose tissue'; 'Fat pad'; 'Subcutaneous adipose tissue'; 'Visceral adipose tissue'; 'White adipose tissue'
+- __Adipose tissue-related__: `Abdominal adipose tissue`; `Adipose tissue`; `Brown adipose tissue`; `Fat pad`; `Subcutaneous adipose tissue`; `Visceral adipose tissue`; `White adipose tissue`
 
-- __Bladder-related__: 'Bladder'; 'Urine'
+- __Bladder-related__: `Bladder`; `Urine`
 
 - __Blood-related__: Blood; Peripheral blood; Plasma; Serum; Umbilical cord blood; Venous blood.
 
