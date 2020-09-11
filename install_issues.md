@@ -287,3 +287,27 @@ Warning: replacing previous import ‘Matrix::update’ by ‘stats::update’ w
 ** testing if installed package keeps a record of temporary installation path
 * DONE (scCATCH)
 ```
+
+### [6] Linux (Ubuntu 18.04), R 4.0.2, by source package --working
+```
+R version 4.0.2 (2020-06-22) -- "Taking Off Again"
+Copyright (C) 2020 The R Foundation for Statistical Computing
+Platform: x86_64-pc-linux-gnu (64-bit)
+
+> install.packages("~/workspace/R/scCATCH_2.1.R-4.0.tar.gz", repos = NULL, type = "source")
+Installing package into ‘/home/shaoxin/R/x86_64-pc-linux-gnu-library/4.0’
+(as ‘lib’ is unspecified)
+* installing *source* package ‘scCATCH’ ...
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (scCATCH)
+```
