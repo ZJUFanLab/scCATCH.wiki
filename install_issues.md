@@ -1,5 +1,4 @@
 - scCATCH is compatible in windows, linuxs and Mac.
-- R 3.6.1 or R 3.6.3 are recommended for installing scCATCH. scCATCH is not available for R >= 4.0 now.
 
 ### [1] Windows 10, R 3.6.1, by source package --working
 ```
