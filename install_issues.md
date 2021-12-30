@@ -2,50 +2,37 @@
 
 ### [1] Windows 10, R 4.1.1, by source package --working
 ```
-> install.packages("D:/github_repo/scCATCH_3.0.tar.gz", repos = NULL, type = "source")
+> install.packages("D:/workspace/github_repo/scCATCH_3.0.tar.gz", repos = NULL, type = "source")
 * installing *source* package 'scCATCH' ...
 ** using staged installation
 ** R
 ** data
 *** moving datasets to lazyload DB
-Registered S3 method overwritten by 'R.oo':
-  method        from       
-  throw.default R.methodsS3
 ** inst
 ** byte-compile and prepare package for lazy loading
-Warning: replacing previous import 'Matrix::cov2cor' by 'stats::cov2cor' when loading 'scCATCH'
-Warning: replacing previous import 'Matrix::toeplitz' by 'stats::toeplitz' when loading 'scCATCH'
-Warning: replacing previous import 'Matrix::update' by 'stats::update' when loading 'scCATCH'
 ** help
 *** installing help indices
   converting help for package 'scCATCH'
-    finding HTML links ... 好了
-    findmarkergenes                         html  
-    mouse_kidney_203_Seurat                 html  
+    finding HTML links ... done
+    cellmatch                               html  
+    createscCATCH                           html  
+    demo_data                               html  
+    demo_geneinfo                           html  
+    demo_marker                             html  
+    findcelltype-scCATCH-method             html  
+    findcelltype                            html  
+    findmarkergene-scCATCH-method           html  
+    findmarkergene                          html  
+    geneinfo                                html  
+    rev_gene                                html  
     scCATCH                                 html  
 ** building package indices
 ** installing vignettes
 ** testing if installed package can be loaded from temporary location
-*** arch - i386
-Warning: replacing previous import 'Matrix::toeplitz' by 'stats::toeplitz' when loading 'scCATCH'
-Warning: replacing previous import 'Matrix::update' by 'stats::update' when loading 'scCATCH'
-Warning: replacing previous import 'Matrix::cov2cor' by 'stats::cov2cor' when loading 'scCATCH'
-*** arch - x64
-Warning: replacing previous import 'Matrix::cov2cor' by 'stats::cov2cor' when loading 'scCATCH'
-Warning: replacing previous import 'Matrix::toeplitz' by 'stats::toeplitz' when loading 'scCATCH'
-Warning: replacing previous import 'Matrix::update' by 'stats::update' when loading 'scCATCH'
 ** testing if installed package can be loaded from final location
-*** arch - i386
-Warning: replacing previous import 'Matrix::toeplitz' by 'stats::toeplitz' when loading 'scCATCH'
-Warning: replacing previous import 'Matrix::update' by 'stats::update' when loading 'scCATCH'
-Warning: replacing previous import 'Matrix::cov2cor' by 'stats::cov2cor' when loading 'scCATCH'
-*** arch - x64
-Warning: replacing previous import 'Matrix::cov2cor' by 'stats::cov2cor' when loading 'scCATCH'
-Warning: replacing previous import 'Matrix::toeplitz' by 'stats::toeplitz' when loading 'scCATCH'
-Warning: replacing previous import 'Matrix::update' by 'stats::update' when loading 'scCATCH'
 ** testing if installed package keeps a record of temporary installation path
 * DONE (scCATCH)
-Making 'packages.html' ... 好了
+Making 'packages.html' ... done
 ```
 
 ### [2] Windows 10, R 4.1.1, by devtools --working
