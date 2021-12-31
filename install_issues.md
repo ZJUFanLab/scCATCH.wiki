@@ -1,7 +1,26 @@
 - scCATCH is compatible in windows, linuxs and Mac.
-
-### [1] Windows 10, R 4.1.1, by source package --working
+### [1] Windows
 ```
+> version
+               _                           
+platform       x86_64-w64-mingw32          
+arch           x86_64                      
+os             mingw32                     
+system         x86_64, mingw32             
+status                                     
+major          4                           
+minor          1.1                         
+year           2021                        
+month          08                          
+day            10                          
+svn rev        80725                       
+language       R                           
+version.string R version 4.1.1 (2021-08-10)
+nickname       Kick Things
+```
+
+```
+# by source package --working
 > install.packages("D:/workspace/github_repo/scCATCH_3.0.tar.gz", repos = NULL, type = "source")
 * installing *source* package 'scCATCH' ...
 ** using staged installation
@@ -35,8 +54,8 @@
 Making 'packages.html' ... done
 ```
 
-### [2] Windows 10, R 4.1.1, by devtools --working
 ```
+# by devtools --working
 > devtools::install_github('ZJUFanLab/scCATCH')
 Using github PAT from envvar GITHUB_PAT
 Downloading GitHub repo ZJUFanLab/scCATCH@HEAD
