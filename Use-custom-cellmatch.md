@@ -1,4 +1,4 @@
-- __`cellmatch`__ is the __system data.frame__ containing the known markers of human and mouse.
+### `cellmatch` is the system data.frame containing the known markers of human and mouse.
 - To use your own marker data.frame, please refer to __`demo_marker`__ to build a new one.
 ```
 demo_marker()
@@ -14,7 +14,7 @@ demo_marker()
 #> 4        NA   T Cell  ACP5 Single-cell sequencing 28622514
 ```
 
-__You can first create a `custom_marker` data.frame and then use it in `findmarkergene()`__
+### You can first create a `custom_marker` data.frame and then use it in `findmarkergene()`
 
 ```
 custom_marker <- data.frame(species = c("Mouse", "Mouse", "Mouse", "Mouse"),
