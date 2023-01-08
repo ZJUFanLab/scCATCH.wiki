@@ -27,7 +27,7 @@ custom_marker <- data.frame(species = c("Mouse", "Mouse", "Mouse", "Mouse"),
                             celltype = c("Hepatocyte", "Hepatocyte", "Hepatocyte", "Hepatocyte"),
                             gene = c("Cyp2f2", "Alb", "Glul", "Cyp2e1"),
                             resource = c("Experiment", "Experiment", "Experiment", "Experiment"),
-                            pmid = c("28166538", "28166538")
+                            pmid = c("28166538", "28166538", "28166538", "28166538"), stringsAsFactors = FALSE
 ```
 
 ```
